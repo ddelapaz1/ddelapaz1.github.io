@@ -695,6 +695,13 @@
     .app-sim:hover .signal { filter:drop-shadow(0 0 5px #38bdf880); }
     .app-sim .tag { border-color:#38bdf830; }
     .app-sim .ripple { background:#38bdf835; }
+    .app-sec { --mint:#f6ad7b; }
+    .app-sec:hover { border-color:#f6ad7b80; }
+    .app-sec::before { background:radial-gradient(400px circle at var(--mx) var(--my),#f6ad7b16,transparent 70%); }
+    .app-sec .wave .ghost { stroke:#f6ad7b35; }
+    .app-sec:hover .signal { filter:drop-shadow(0 0 5px #f6ad7b80); }
+    .app-sec .tag { border-color:#f6ad7b30; }
+    .app-sec .ripple { background:#f6ad7b35; }
   </style>
 </head>
 
@@ -735,7 +742,7 @@
       <section class="reveal" aria-labelledby="apps-title">
         <div class="section-heading">
           <h2 id="apps-title">Les meves aplicacions</h2>
-          <span class="count">03 MÒDULS / 17 APPS</span>
+          <span class="count">03 MÒDULS / 18 APPS</span>
         </div>
 
         <!-- Cada mòdul és una carpeta desplegable: afegeix les targetes noves dins del seu <ul class="apps">. -->
@@ -1000,7 +1007,7 @@
                 <span class="module-code">EEB0 · Mòdul 0962</span>
                 <span class="module-name">Sistemes de potència</span>
               </span>
-              <span class="module-count">8 aplicacions</span>
+              <span class="module-count">9 aplicacions</span>
               <svg class="module-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8l4 4 4-4"/></svg>
             </summary>
 
@@ -1168,6 +1175,33 @@
                     <div>
                       <h3 id="sim-title">CADwebSimu</h3>
                       <p id="sim-desc">Editor i simulador d'esquemes elèctrics de comandament i potència: contactors, temporitzadors, relés tèrmics i arrencada de motors trifàsics.</p>
+                    </div>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </div>
+                </a>
+              </li>
+
+              <li>
+                <a class="app app-sec" href="/calcul-seccions-2/" aria-labelledby="sec-title" aria-describedby="sec-desc">
+                  <div class="card-top">
+                    <span>LAB / 019</span>
+                    <span class="tag">REBT · ITC-BT-19 · 3D</span>
+                  </div>
+                  <svg class="wave" viewBox="0 0 460 95" aria-hidden="true">
+                    <path d="M0 47.5H460" stroke="#ffffff15" />
+                    <circle class="ghost" cx="95" cy="47.5" r="36" />
+                    <circle class="ghost" cx="95" cy="47.5" r="28" stroke-dasharray="4 4" />
+                    <circle class="signal" pathLength="900" cx="95" cy="31" r="8" />
+                    <circle class="signal" pathLength="900" cx="80" cy="56" r="8" />
+                    <circle class="signal" pathLength="900" cx="110" cy="56" r="8" />
+                    <path class="ghost" d="M165 26H435 M165 69H435 M200 26V69 M260 26V69 M320 26V69 M380 26V69" />
+                    <path class="signal" pathLength="900" d="M165 34 L435 52" />
+                    <path class="ghost" d="M165 56 L435 64" stroke-dasharray="4 4" />
+                  </svg>
+                  <div class="card-bottom">
+                    <div>
+                      <h3 id="sec-title">Càlcul de seccions ITC-BT-19</h3>
+                      <p id="sec-desc">Procediment REBT, calculadora pas a pas, exercicis aleatoris (Cu/Al) i visor 3D dels mètodes d'instal·lació (A1–G i soterrats).</p>
                     </div>
                     <span class="arrow" aria-hidden="true">→</span>
                   </div>
