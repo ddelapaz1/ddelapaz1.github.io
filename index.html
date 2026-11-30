@@ -702,6 +702,13 @@
     .app-sec:hover .signal { filter:drop-shadow(0 0 5px #f6ad7b80); }
     .app-sec .tag { border-color:#f6ad7b30; }
     .app-sec .ripple { background:#f6ad7b35; }
+    .app-mf { --mint:#67e8f9; }
+    .app-mf:hover { border-color:#67e8f980; }
+    .app-mf::before { background:radial-gradient(400px circle at var(--mx) var(--my),#67e8f916,transparent 70%); }
+    .app-mf .wave .ghost { stroke:#67e8f935; }
+    .app-mf:hover .signal { filter:drop-shadow(0 0 5px #67e8f980); }
+    .app-mf .tag { border-color:#67e8f930; }
+    .app-mf .ripple { background:#67e8f935; }
   </style>
 </head>
 
@@ -742,7 +749,7 @@
       <section class="reveal" aria-labelledby="apps-title">
         <div class="section-heading">
           <h2 id="apps-title">Les meves aplicacions</h2>
-          <span class="count">03 MÒDULS / 18 APPS</span>
+          <span class="count">03 MÒDULS / 19 APPS</span>
         </div>
 
         <!-- Cada mòdul és una carpeta desplegable: afegeix les targetes noves dins del seu <ul class="apps">. -->
@@ -929,7 +936,7 @@
                 <span class="module-code">EE10 · Mòdul 0237</span>
                 <span class="module-name">ICT</span>
               </span>
-              <span class="module-count">2 aplicacions</span>
+              <span class="module-count">3 aplicacions</span>
               <svg class="module-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8l4 4 4-4"/></svg>
             </summary>
 
@@ -977,7 +984,34 @@
                 </a>
               </li>
 
-              <!-- Qüestionaris ICT amagats de moment per als alumnes: per tornar-los a mostrar, treu aquest comentari i posa "3 aplicacions" al comptador del mòdul.
+              <li>
+                <a class="app app-mf" href="/moment_flector/" aria-labelledby="mf-title" aria-describedby="mf-desc">
+                  <div class="card-top">
+                    <span>LAB / 020</span>
+                    <span class="tag">Captació · Vent · 2.5D</span>
+                  </div>
+                  <svg class="wave" viewBox="0 0 460 95" aria-hidden="true">
+                    <path d="M0 86H460" stroke="#ffffff18" />
+                    <!-- Base de torreta + pal vertical -->
+                    <path class="ghost" d="M210 86L222 64H238L250 86 M215 76H245 M216 86L244 76 M244 86L216 76" />
+                    <path class="signal" pathLength="900" d="M230 86V10 M230 20H278 M245 14V26 M258 15V25 M270 16V24 M230 39H264 M264 39a12 5 0 1 0 0.1 0 M230 56H250 M250 44C264 50 264 62 250 68" />
+                    <!-- Vectors de vent Q_i -->
+                    <path class="ghost" d="M135 20H214 M206 16L214 20L206 24 M150 39H214 M206 35L214 39L206 43 M110 56H214 M206 52L214 56L206 60" />
+                    <!-- Diagrama de moment flector M(z) -->
+                    <path class="ghost" d="M320 12V82H415" stroke-dasharray="3 3" />
+                    <path class="signal" pathLength="900" d="M320 18L334 39L358 56L406 82H320" />
+                  </svg>
+                  <div class="card-bottom">
+                    <div>
+                      <h3 id="mf-title">Càlcul del moment flector</h3>
+                      <p id="mf-desc">Simulador interactiu del sistema de captació ICT: col·loca antenes (FM, DAB, TDT i parabòliques) sobre un pal a paret o torreta i comprova si aguanta a 130 i 150 km/h.</p>
+                    </div>
+                    <span class="arrow" aria-hidden="true">→</span>
+                  </div>
+                </a>
+              </li>
+
+              <!-- Qüestionaris ICT amagats de moment per als alumnes: per tornar-los a mostrar, treu aquest comentari i posa "4 aplicacions" al comptador del mòdul.
               <li>
                 <a class="app app-quiz" href="/questionaris_ict/" aria-labelledby="quiz-title" aria-describedby="quiz-desc">
                   <div class="card-top">
